@@ -1,0 +1,1 @@
+{"mcpServers":{"rushqa":{"type":"stdio","command":"node","args":["rush.mjs"]}}}
